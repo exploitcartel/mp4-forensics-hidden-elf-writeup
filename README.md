@@ -17,7 +17,7 @@
 
 Write-up of a medium file forensics lab. After the previous challenge was beaten, the adversary sends a video message taunting the team. The lab gives only the video file itself (no target machine) and says the message "is hiding a part". Everything had to be found inside the file.
 
-Flag format: three letters, a hyphen, five letters (`ABC-DEFGH`). The flag is `[REDACTED]` in this write-up.
+Flag format: three letters, a hyphen, five letters (`ABC-DEFGH`). The flag is `BCA-BGHCD`.
 
 ## `$ cat findings.txt`
 
@@ -138,12 +138,12 @@ Because the program has no scripted interface, it was driven through a pseudo-te
 
 Replaying that exact move sequence against the real program produced the final board:
 
-![Solved board with the code redacted](images/05-game-solved-ransommit-reveal.png)
+![Solved board with the code](images/05-game-solved-ransommit-reveal.png)
 
 Two things happened at once:
 
 - The ASCII-art banner above the puzzle resolved into the word **RANSOMMIT**, consistent with the uplink host seen in the previous boot-to-root lab.
-- The label row, with the crates covering four of the eight tiles, spelled out the code directly. The flag is `[REDACTED]` (redacted in the screenshot as well).
+- The label row, with the crates covering four of the eight tiles, spelled out the code directly. The flag is `BCA-BGHCD`.
 
 ---
 
